@@ -9,6 +9,8 @@ Solo requiere la librería externa (collections)
 Simplemente escribir en la consola `python` seguido de `gramatica.py`, la gramatica fue la dada en los ejercicios y puedes pasar de un txt a otro modificando `archivo` en el main (archivo modificable para pruebas).<br>
 <img width="331" height="53" alt="image" src="https://github.com/user-attachments/assets/e70f12f3-97f1-4362-8727-238e3d5a9e98" />
 
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------
 # Documentacion codigo
 
 ## 1. Lectura de la gramática
